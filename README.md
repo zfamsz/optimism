@@ -19,6 +19,7 @@ In this repository, you'll find numerous core components of the OP Stack, the de
 - If you want to build on top of OP Mainnet, refer to the [Optimism Community Hub](https://community.optimism.io)
 - If you want to build your own OP Stack based blockchain, refer to the [OP Stack docs](https://stack.optimism.io)
 - If you want to contribute to the OP Stack, check out the [Protocol Specs](./specs)
+- For safety guidance about historical airdrops and wallet security, see [Airdrop Safety Notes](./docs/airdrop-safety.md)
 
 ## Community
 
