@@ -1,12 +1,3 @@
-> **This is NOT the official Optimism repository.**
->
-> This is a **personal snapshot** of the Optimism monorepo (OP Stack, code as of June 2023), kept here for my RetroPGF 3 application (Oct 2023). The OP Stack code below is the work of the Optimism Collective, not mine.
->
-> My own addition is [`docs/airdrop-safety.md`](./docs/airdrop-safety.md) — independent safety notes about airdrops, added Nov 2026. It is not an official announcement, eligibility checker, or claim portal.
->
-> Official repo: [ethereum-optimism/optimism](https://github.com/ethereum-optimism/optimism) · Official site: [optimism.io](https://optimism.io)
-
----
 
 
 <div align="center">
